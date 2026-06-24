@@ -9,6 +9,7 @@
     "lint": "eslint",
     "format": "prettier --write .",
     "tsc": "tsc --noEmit",
+    "check": "pnpm format && pnpm tsc && pnpm lint",
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
